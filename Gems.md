@@ -1,0 +1,1 @@
+Uma lista das Gems utilizadas no projeto
